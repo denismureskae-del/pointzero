@@ -12,17 +12,16 @@ const AfterSection = () => {
 
         <AnimatedSection delay={0.1}>
           <p className="text-body text-muted-foreground mb-10">
-            После разговора человек не возвращается к прежней форме — не потому что «что-то сделано», 
-            а потому что старая конструкция больше не выдерживает реальность.
+            После разговора может измениться взгляд на привычные схемы. Цель — заметить, где старая конструкция расходится с реальностью, и увидеть собственные варианты действий. Результаты индивидуальны.
           </p>
         </AnimatedSection>
 
         <AnimatedSection delay={0.2}>
           <div className="space-y-4 text-left max-w-md mx-auto mb-12">
             {[
-              "Исчезает груз неработающих схем",
-              "Остаётся чистая конфигурация",
-              "Появляются реальные выборы, без фантазий и иллюзий",
+              "Может стать меньше груза неработающих схем",
+              "Может появиться более ясное понимание себя",
+              "Становится легче увидеть реальные варианты выбора",
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-4">
                 <div className="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
@@ -35,7 +34,7 @@ const AfterSection = () => {
         <AnimatedSection delay={0.3}>
           <p className="text-2xl md:text-3xl font-bold text-foreground">
             Ты остаёшься с собой,{" "}
-            <span className="text-primary">но без лишних форм.</span>
+            <span className="text-primary">и можешь пересмотреть лишние формы.</span>
           </p>
         </AnimatedSection>
       </div>

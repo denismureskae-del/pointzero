@@ -16,7 +16,7 @@ const Index = () => {
     <div className="relative min-h-screen overflow-x-hidden bg-background">
       <GlassNavbar />
       
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <HeroSection />
         <AntiPositionSection />
         <ForWhoSection />

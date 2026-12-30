@@ -8,7 +8,7 @@ const CTASection = () => {
       <div className="container max-w-2xl text-center">
         <AnimatedSection>
           <h2 className="heading-section text-foreground mb-6">
-            Начать необратимые изменения
+            Начать с ясности
           </h2>
         </AnimatedSection>
 
@@ -17,7 +17,7 @@ const CTASection = () => {
             Первый разговор — не обязательство.
           </p>
           <p className="text-body text-foreground mb-12 font-medium">
-            Он — точка сдвига, которую можно пройти прямо сейчас.
+            Бесплатное знакомство 15–20 минут. Без обязательств
           </p>
         </AnimatedSection>
 
@@ -31,7 +31,7 @@ const CTASection = () => {
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <MessageCircle className="w-5 h-5" />
+              <MessageCircle aria-hidden="true" className="w-5 h-5" />
               Написать в WhatsApp
             </motion.a>
 
@@ -43,7 +43,7 @@ const CTASection = () => {
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <Send className="w-5 h-5" />
+              <Send aria-hidden="true" className="w-5 h-5" />
               Написать в Telegram
             </motion.a>
           </div>

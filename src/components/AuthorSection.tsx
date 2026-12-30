@@ -18,6 +18,10 @@ const AuthorSection = () => {
                 <img
                   src="https://cdn.poehali.dev/files/photo_2025-11-11_16-02-37.jpeg"
                   alt="Denis Mureskae — автор метода Точка Ноль, инженер формы личности"
+                  width={560}
+                  height={720}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>

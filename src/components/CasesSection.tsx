@@ -24,7 +24,7 @@ const CasesSection = () => {
       <div className="container max-w-4xl">
         <AnimatedSection>
           <h2 className="heading-section text-foreground text-center mb-16">
-            Результаты, которые нельзя отменить
+            Опыт индивидуальной работы
           </h2>
         </AnimatedSection>
 

@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import AnimatedItem from "./AnimatedItem";
 import { ReactNode } from "react";
 
 interface AnimatedSectionProps {
@@ -9,7 +9,7 @@ interface AnimatedSectionProps {
 
 const AnimatedSection = ({ children, className = "", delay = 0 }: AnimatedSectionProps) => {
   return (
-    <motion.div
+    <AnimatedItem
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
@@ -21,7 +21,7 @@ const AnimatedSection = ({ children, className = "", delay = 0 }: AnimatedSectio
       className={className}
     >
       {children}
-    </motion.div>
+    </AnimatedItem>
   );
 };
 

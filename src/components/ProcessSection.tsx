@@ -1,4 +1,5 @@
 import AnimatedSection from "@/components/AnimatedSection";
+import ContactCTA from "@/components/ContactCTA";
 import { motion } from "framer-motion";
 
 const steps = [
@@ -57,9 +58,10 @@ const ProcessSection = () => {
 
         <AnimatedSection delay={0.4}>
           <p className="text-foreground font-bold text-center mt-16 text-lg">
-            Сдвиг точки зрения — не процесс, а <span className="text-primary">необратимое изменение</span>.
+            Цель разговора — <span className="text-primary">сдвиг точки зрения</span> и более ясный выбор.
           </p>
         </AnimatedSection>
+        <ContactCTA />
       </div>
     </section>
   );
